@@ -1,4 +1,4 @@
-package com.example.GEmialSender.Model;
+package com.example.GEmailSender.Model;
 
 import lombok.Data;
 

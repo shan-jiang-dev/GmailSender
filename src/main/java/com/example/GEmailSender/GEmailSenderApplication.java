@@ -1,13 +1,13 @@
-package com.example.GEmialSender;
+package com.example.GEmailSender;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class GEmialSenderApplication {
+public class GEmailSenderApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(GEmialSenderApplication.class, args);
+		SpringApplication.run(GEmailSenderApplication.class, args);
 	}
 
 }

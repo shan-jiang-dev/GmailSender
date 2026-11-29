@@ -1,11 +1,11 @@
-package com.example.GEmialSender.Service;
+package com.example.GEmailSender.Service;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.mail.SimpleMailMessage;
 import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.stereotype.Service;
 
-import com.example.GEmialSender.Model.GEmailSender;
+import com.example.GEmailSender.Model.GEmailSender;
 
 @Service
 public class GEmailSenderService {
