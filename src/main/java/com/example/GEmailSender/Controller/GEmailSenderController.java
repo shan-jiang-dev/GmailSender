@@ -28,6 +28,6 @@ public class GEmailSenderController {
 	@ResponseBody
 	public String sendMail(@ModelAttribute GEmailSender gEmailSender) {
 		gEmailSenderService.sendMail(gEmailSender);
-		return "sent";
+		return "Email is sent!";
 	}
 }

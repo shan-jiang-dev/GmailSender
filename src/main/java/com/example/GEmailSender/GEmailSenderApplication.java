@@ -8,6 +8,7 @@ public class GEmailSenderApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(GEmailSenderApplication.class, args);
+
 	}
 
 }
