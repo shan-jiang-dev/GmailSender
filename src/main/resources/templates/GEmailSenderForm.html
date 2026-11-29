@@ -1,0 +1,22 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<title>G-Email Sender</title>
+</head>
+<body>
+	
+	<form th:action="@{/sendmail}" method="post">
+		<label for="to">To:</label>
+		<input type="text" id="to" name="to">
+		
+		<label for="subject">Subject:</label>
+		<input type="text" id="subject" name="subject">
+		
+		<label for="message">Message:</label>
+		<textarea id="message" name="message">
+		
+		<button type="submit">SEND</button>
+	
+	</form>
+	
+</body>
+</html>
