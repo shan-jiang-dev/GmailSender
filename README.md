@@ -2,6 +2,10 @@
 
 A lightweight email-sending application built with **Java and Spring Boot**. SnailMail Sender provides a simple interface for composing and sending emails through Gmail SMTP.
 
+## Related Project
+
+This project is part of the SnailMail email management system and works alongside [SnailMailReceive](https://github.com/shan-jiang-dev/SnailMail), which handles email retrieval and inbox management.
+
 ## Features
 
 - **Send Emails** – Send emails to recipients using Gmail SMTP.
@@ -9,10 +13,6 @@ A lightweight email-sending application built with **Java and Spring Boot**. Sna
 - **Thymeleaf Integration** – Use a server-rendered interface for email composition.
 - **SMTP Integration** – Send emails using Spring Boot's JavaMailSender.
 - **Form Handling** – Process email requests using Spring MVC.
-
-## Related Project
-
-This project is part of the SnailMail email management system and works alongside [SnailMailReceive](https://github.com/shan-jiang-dev/SnailMail), which handles email retrieval and inbox management.
 
 ## Tech Stack
 
