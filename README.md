@@ -1,8 +1,8 @@
-# 🐌 SnailMail Sender
+# SnailMail Sender
 
 A lightweight email-sending application built with **Java and Spring Boot**. SnailMail Sender provides a simple interface for composing and sending emails through Gmail SMTP.
 
-## ✨ Features
+## Features
 
 - **Send Emails** – Send emails to recipients using Gmail SMTP.
 - **Simple Email Composition** – Enter the recipient, subject, and message content.
@@ -10,11 +10,11 @@ A lightweight email-sending application built with **Java and Spring Boot**. Sna
 - **SMTP Integration** – Send emails using Spring Boot's JavaMailSender.
 - **Form Handling** – Process email requests using Spring MVC.
 
-## 🔗 Related Project
+## Related Project
 
 This project is part of the SnailMail email management system and works alongside [SnailMailReceiver](https://github.com/shan-jiang-dev/SnailMailReceiver), which handles email retrieval and inbox management.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -26,7 +26,7 @@ This project is part of the SnailMail email management system and works alongsid
 | Maven | Dependency Management |
 | Lombok | Reduce Boilerplate Code |
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 SnailMailSender/
@@ -46,7 +46,7 @@ SnailMailSender/
 └── README.md
 ```
 
-## ⚙️ Getting Started
+## Getting Started
 
 ### 1. Clone the Repository
 
@@ -88,7 +88,7 @@ Open your browser and navigate to:
 http://localhost:8080
 ```
 
-## 📧 How It Works
+## How It Works
 
 1. The user enters the recipient's email address, subject, and message.
 2. Spring MVC handles the submitted email form.
