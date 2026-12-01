@@ -12,7 +12,7 @@ A lightweight email-sending application built with **Java and Spring Boot**. Sna
 
 ## Related Project
 
-This project is part of the SnailMail email management system and works alongside [SnailMailReceiver](https://github.com/shan-jiang-dev/SnailMailReceiver), which handles email retrieval and inbox management.
+This project is part of the SnailMail email management system and works alongside [SnailMailReceive](https://github.com/shan-jiang-dev/SnailMail), which handles email retrieval and inbox management.
 
 ## Tech Stack
 
