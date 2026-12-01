@@ -5,6 +5,7 @@ import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.ResponseBody;
 
 import com.example.GEmailSender.Model.GEmailSender;
@@ -26,7 +27,7 @@ public class GEmailSenderController {
 	
 	@PostMapping("/sendmail")
 	@ResponseBody
-	public String sendMail(@ModelAttribute GEmailSender gEmailSender) {
+	public String sendMail(@RequestBody GEmailSender gEmailSender) {
 		gEmailSenderService.sendMail(gEmailSender);
 		return "Email is sent!";
 	}
